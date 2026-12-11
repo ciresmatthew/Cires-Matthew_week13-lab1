@@ -2,16 +2,15 @@
 
 ## Student Information
 
-- Student name:
-- Week:
-- Lab:
-- Date:
+- Student name: Matthew Cires
+- Week: 13
+- Lab:1
+- Date:12/11/26
 
 ## AI Use
 
 Did you use an AI tool for this lab?
 
-- [ ] Yes
 - [ ] No
 
 If yes, complete the sections below. If no, write “No AI tool was used” under Summary.
@@ -44,7 +43,7 @@ Response:
 
 Describe one concept or programming skill you understand better after completing the lab.
 
-Response:
+Response:I learned how to use lists in Python to add, display, and remove items while using loops to keep the program running.
 
 ## Summary
 
